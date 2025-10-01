@@ -1,0 +1,14 @@
+/node_modules
+*.env
+.DS_Store
+/build
+/logs
+*.log
+/coverage
+/dist
+*.tmp
+*.bak
+.idea
+.vscode
+*.swp
+*.swo
